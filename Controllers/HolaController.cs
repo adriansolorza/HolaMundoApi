@@ -11,5 +11,12 @@ namespace HolaMundoApi.Controllers
         {
             return Ok("Hola Mundo");
         }
+
+        [HttpGet("holatu")]
+        public IActionResult HolaTu()
+        {
+            return Ok("Hola Tu");
+        }
+        
     }
 }
