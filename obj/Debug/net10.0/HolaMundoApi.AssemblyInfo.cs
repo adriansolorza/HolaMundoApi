@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("HolaMundoApi")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+9b947e377ccac410e2a86f03b21c1de0fa1ec36a")]
 [assembly: System.Reflection.AssemblyProductAttribute("HolaMundoApi")]
 [assembly: System.Reflection.AssemblyTitleAttribute("HolaMundoApi")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
