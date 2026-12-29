@@ -9,7 +9,8 @@ namespace HolaMundoApi.Controllers
         [HttpGet("hola")]
         public IActionResult Hola()
         {
-            return Ok("Hola Mundo");
+            //return Ok("Hola Mundo");
+            return null;
         }
 
         [HttpGet("holatu")]
@@ -17,6 +18,12 @@ namespace HolaMundoApi.Controllers
         {
             return Ok("Hola Tu");
         }
-        
+
+        [HttpGet("{nombre}")]
+        public IActionResult HolaNombre(string nombre)
+        {
+            return Ok($"Hola {nombre}");
+        }
+
     }
 }
